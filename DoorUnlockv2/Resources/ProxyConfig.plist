@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>proxyBaseURL</key>
+	<string>https://cloudcity.csumb.edu:8443</string>
+	<key>userId</key>
+	<string>test-user</string>
+	<key>bearerToken</key>
+	<string></string>
+	<key>clientCertP12</key>
+	<string>aperikeyClient</string>
+	<key>clientCertPassword</key>
+	<string>testproxypass</string>
+</dict>
+</plist>

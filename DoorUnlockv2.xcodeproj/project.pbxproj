@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		FD54F72A2F9FE507001EBED8 /* assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FD54F7292F9FE507001EBED8 /* assets.xcassets */; };
+		FD54F72B2F9FE507001EBED8 /* assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FD54F7292F9FE507001EBED8 /* assets.xcassets */; };
+		FD54F72C2F9FE507001EBED8 /* assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FD54F7292F9FE507001EBED8 /* assets.xcassets */; };
+		FD9E27432F99252E00A23EBA /* terminal commands.md in Resources */ = {isa = PBXBuildFile; fileRef = FD9E27422F99252E00A23EBA /* terminal commands.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		3B72603F2F6B04A900505045 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,11 +34,44 @@
 		3B7260312F6B04A800505045 /* DoorUnlockv2.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DoorUnlockv2.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		3B72603E2F6B04A900505045 /* DoorUnlockv2Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DoorUnlockv2Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		3B7260482F6B04A900505045 /* DoorUnlockv2UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DoorUnlockv2UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FD54F7292F9FE507001EBED8 /* assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = assets.xcassets; sourceTree = "<group>"; };
+		FD9E27422F99252E00A23EBA /* terminal commands.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "terminal commands.md"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		3B72606A2F6B1A8200505045 /* Exceptions for "DoorUnlockv2" folder in "DoorUnlockv2Tests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Resources/aperikeyClient.p12,
+				Resources/appicon.png,
+				Resources/applogo.png,
+				Resources/ProxyConfig.plist,
+				Views/ContentView.swift,
+				Views/LogView.swift,
+			);
+			target = 3B72603D2F6B04A900505045 /* DoorUnlockv2Tests */;
+		};
+		3B72606B2F6B1A8200505045 /* Exceptions for "DoorUnlockv2" folder in "DoorUnlockv2UITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Resources/aperikeyClient.p12,
+				Resources/appicon.png,
+				Resources/applogo.png,
+				Resources/ProxyConfig.plist,
+				Views/ContentView.swift,
+				Views/LogView.swift,
+			);
+			target = 3B7260472F6B04A900505045 /* DoorUnlockv2UITests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		3B7260332F6B04A800505045 /* DoorUnlockv2 */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				3B72606A2F6B1A8200505045 /* Exceptions for "DoorUnlockv2" folder in "DoorUnlockv2Tests" target */,
+				3B72606B2F6B1A8200505045 /* Exceptions for "DoorUnlockv2" folder in "DoorUnlockv2UITests" target */,
+			);
 			path = DoorUnlockv2;
 			sourceTree = "<group>";
 		};
@@ -75,6 +115,8 @@
 		3B7260282F6B04A800505045 = {
 			isa = PBXGroup;
 			children = (
+				FD54F7332F9FFFCC001EBED8 /* New Group */,
+				FD9E27422F99252E00A23EBA /* terminal commands.md */,
 				3B7260332F6B04A800505045 /* DoorUnlockv2 */,
 				3B7260412F6B04A900505045 /* DoorUnlockv2Tests */,
 				3B72604B2F6B04A900505045 /* DoorUnlockv2UITests */,
@@ -92,6 +134,14 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		FD54F7332F9FFFCC001EBED8 /* New Group */ = {
+			isa = PBXGroup;
+			children = (
+				FD54F7292F9FE507001EBED8 /* assets.xcassets */,
+			);
+			path = "New Group";
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -99,6 +149,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 3B7260522F6B04A900505045 /* Build configuration list for PBXNativeTarget "DoorUnlockv2" */;
 			buildPhases = (
+				FD27477C2FAAAB9C000C9C15 /* Run Script */,
 				3B72602D2F6B04A800505045 /* Sources */,
 				3B72602E2F6B04A800505045 /* Frameworks */,
 				3B72602F2F6B04A800505045 /* Resources */,
@@ -212,6 +263,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				FD54F72A2F9FE507001EBED8 /* assets.xcassets in Resources */,
+				FD9E27432F99252E00A23EBA /* terminal commands.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -219,6 +272,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				FD54F72B2F9FE507001EBED8 /* assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -226,10 +280,33 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				FD54F72C2F9FE507001EBED8 /* assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		FD27477C2FAAAB9C000C9C15 /* Run Script */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Run Script";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(SRCROOT)/DoorUnlockv2/BuildVersion.swift",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "#!/bin/bash\nYEAR=$(date \"+%Y\")\nMONTH=$(date \"+%m\" | awk '{printf \"%d\", $1}')\nDAY=$(date \"+%d\" | awk '{printf \"%d\", $1}')\nTIME=$(date \"+%H%M\")\nVERSION=\"${YEAR}.${MONTH}.${DAY}.${TIME}\"\n\ncat > \"${SRCROOT}/DoorUnlockv2/BuildVersion.swift\" << EOF\n// Auto-generated at build time — do not edit\nenum Build {\n    static let version = \"${VERSION}\"\n}\nEOF\n";
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		3B72602D2F6B04A800505045 /* Sources */ = {
@@ -400,6 +477,7 @@
 				DEVELOPMENT_TEAM = S3YWS6M2XT;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Aperikey;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -428,6 +506,7 @@
 				DEVELOPMENT_TEAM = S3YWS6M2XT;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Aperikey;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
